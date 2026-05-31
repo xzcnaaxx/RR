@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Квест</title>
+</head>
+<body style="text-align:center; font-family:Arial; margin-top:100px;">
+
+<h2>Введите код</h2>
+
+<input id="code" style="font-size:20px;" placeholder="код">
+
+<br><br>
+
+<button onclick="check()" style="font-size:18px;">Проверить</button>
+
+<p id="out" style="font-size:22px; margin-top:20px;"></p>
+
+<script>
+function check() {
+  let code = document.getElementById("code").value;
+
+  if (code === "10608") {
+    document.getElementById("out").innerHTML =
+      "Вологодский переулок 2)";
+  } else {
+    document.getElementById("out").innerHTML =
+      "Неверно. Попробуй ещё раз ";
+  }
+}
+</script>
+
+</body>
+</html>
